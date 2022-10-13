@@ -1,5 +1,5 @@
 ## 这里开始记录和分享关于设计模式的知识...  
 关于设计模式，它包含**六大设计原则**，分别为：单一职责原则、里氏替换原则、依赖倒置原则、接口隔离原则、迪米特原则和开放封闭原则。还包含**三大类设计模式**，分别为：创建型模式，共五种；结构型模式，共七种；行为型模式，共十一种。在这里，关于每种设计模式，我们以一个实例进行描述，并结合相应代码进行解释。  
 ### 下面是相关链接：  
-[1.简单工厂模式](https://github.com/ucas-zc-learning/design_pattern/wiki/%E7%AE%80%E5%8D%95%E5%B7%A5%E5%8E%82%E6%A8%A1%E5%BC%8F)  
+[1.简单工厂模式](https://github.com/ucas-zc-learning/design_pattern/wiki/1.%E7%AE%80%E5%8D%95%E5%B7%A5%E5%8E%82%E6%A8%A1%E5%BC%8F)  
 [2.策略模式](https://github.com/ucas-zc-learning/design_pattern/wiki/2.%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F)
