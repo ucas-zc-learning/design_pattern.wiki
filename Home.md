@@ -3,4 +3,5 @@
 ### 下面是相关链接：  
 [1.简单工厂模式](https://github.com/ucas-zc-learning/design_pattern/wiki/1.%E7%AE%80%E5%8D%95%E5%B7%A5%E5%8E%82%E6%A8%A1%E5%BC%8F)  
 [2.策略模式](https://github.com/ucas-zc-learning/design_pattern/wiki/2.%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F)  
-[3.单一职则原则（SRP）](https://github.com/ucas-zc-learning/design_pattern/wiki/3.%E5%8D%95%E4%B8%80%E8%81%8C%E8%B4%A3%E5%8E%9F%E5%88%99%EF%BC%88SRP%EF%BC%89)
+[3.单一职则原则（SRP）](https://github.com/ucas-zc-learning/design_pattern/wiki/3.%E5%8D%95%E4%B8%80%E8%81%8C%E8%B4%A3%E5%8E%9F%E5%88%99%EF%BC%88SRP%EF%BC%89)  
+[4.开放-封闭原则（OCP）](https://github.com/ucas-zc-learning/design_pattern/wiki/4.%E5%BC%80%E6%94%BE-%E5%B0%81%E9%97%AD%E5%8E%9F%E5%88%99%EF%BC%88OCP%EF%BC%89)  
